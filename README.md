@@ -31,3 +31,7 @@ Publish the `netlify-dist/` folder to any static host.
 - WhatsApp number and preset messages: `WHATSAPP` and `PRESETS` in `src/main.js`
 
 Run `npm run build` after changing anything in `src/`.
+
+## GitHub Pages
+
+Every push to `main` publishes `dist/` through `.github/workflows/pages.yml`. In the repository, set Settings → Pages → Source to **GitHub Actions** once.
