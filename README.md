@@ -34,4 +34,5 @@ Run `npm run build` after changing anything in `src/`.
 
 ## GitHub Pages
 
-Every push to `main` publishes `dist/` through `.github/workflows/pages.yml`. In the repository, set Settings → Pages → Source to **GitHub Actions** once.
+GitHub Pages publishes the repository root from `main`. Keep the root `index.html`
+and `dist/` assets in sync when changing the site.
