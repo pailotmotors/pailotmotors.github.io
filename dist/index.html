@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#03090c">
+<meta name="description" content="Precision-built induction motors, brake motors and coolant pumps. Pailot Motors — engineered in Rajkot, India, since 2011.">
+<title>Pailot Motors — Engineering in Motion</title>
+<link rel="preload" href="assets/fonts/unbounded-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+</head>
+<body class="is-loading">
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Preloader -->
+<div id="loader" aria-live="polite">
+  <div class="loader-inner">
+    <img class="loader-logo" src="assets/logo-white.png" alt="Pailot Motors" width="745" height="326">
+    <div class="loader-count"><span id="loader-num">000</span><i>%</i></div>
+    <div class="loader-bar"><i id="loader-bar"></i></div>
+    <p class="loader-note" id="loader-note">Assembling the 112F motor…</p>
+  </div>
+  <div class="loader-panel lp-top"></div><div class="loader-panel lp-bottom"></div>
+</div>
+
+<!-- Persistent 3D scene -->
+<div id="scene-back" aria-hidden="true">
+  <svg class="tach" viewBox="-500 -500 1000 1000"><g id="tach-outer"></g><g id="tach-mid"></g><g id="tach-inner"></g></svg>
+  <div class="giant-bg"><span id="giant-text">PAILOT</span></div>
+</div>
+<p class="film-caption mono" aria-hidden="true"></p>
+<canvas id="scene" aria-hidden="true"></canvas>
+<div id="callouts" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- Cursor -->
+<div id="cursor" aria-hidden="true"><i class="c-dot"></i><i class="c-ring"><span></span></i></div>
+
+<header class="site-header">
+  <a class="brand" href="#home" aria-label="Pailot Motors home"><img src="assets/logo-white.png" alt="Pailot Motors" width="745" height="326"></a>
+  <nav id="nav" aria-label="Main navigation">
+    <a href="#engineering" data-cursor="Explore"><span>01</span>Engineering</a>
+    <a href="#range"><span>02</span>Range</a>
+    <a href="#about"><span>03</span>Company</a>
+    <a href="#industries"><span>04</span>Industries</a>
+    <a href="#catalogue"><span>05</span>Catalogue</a>
+  </nav>
+  <div class="header-actions">
+    <a class="btn btn-sm magnetic" href="#contact"><span>Let’s talk</span><i>↗</i></a>
+    <button id="menu-button" aria-expanded="false" aria-controls="nav" aria-label="Open navigation"><span></span><span></span></button>
+  </div>
+</header>
+
+<aside class="hud" aria-hidden="true">
+  <div class="hud-index"><b id="hud-num">01</b><span>/ 06</span></div>
+  <div class="hud-line"><i id="hud-fill"></i></div>
+  <div class="hud-label" id="hud-label">Home</div>
+</aside>
+
+<main id="main">
+
+<!-- 01 HERO -->
+<section class="hero" id="home" data-section="Home" aria-labelledby="hero-title">
+  <div class="hero-top">
+    <p class="mono"><i class="live-dot"></i> PAILOT MOTORS / ENGINEERED IN INDIA</p>
+    <p class="mono hero-since">SINCE 2011</p>
+  </div>
+  <div class="hero-copy">
+    <p class="mono hero-over" data-split-lines>PRECISION BUILT. PURPOSE DRIVEN.</p>
+    <h1 id="hero-title"><span class="line"><span class="line-in">Powering</span></span><span class="line"><span class="line-in">what’s <em>next.</em></span></span></h1>
+    <div class="hero-row">
+      <p class="hero-intro">Real engineering. Reliable motion.<br>Discover motors built around your application.</p>
+      <div class="hero-cta">
+        <a class="btn magnetic" href="#range"><span>Explore the motors</span><i>↗</i></a>
+        <a class="btn btn-ghost magnetic" href="assets/pailot-catalogue-2026.pdf" download><span>Catalogue</span><i>↓</i></a>
+      </div>
+    </div>
+  </div>
+  <div class="hero-spec">
+    <div class="spec-chip"><span class="mono">MODEL</span><b>112F</b></div>
+    <div class="spec-chip"><span class="mono">PHASE</span><b>1 &amp; 3</b></div>
+    <div class="spec-chip"><span class="mono">RANGE</span><b>0.15–50 HP</b></div>
+  </div>
+  <div class="hero-hint"><span class="mono"><i class="drag-icon"></i> DRAG TO ROTATE THE 112F</span></div>
+  <div class="hero-bottom">
+    <a href="#engineering" class="scroll-cue mono"><span class="scroll-track"><i></i></span> SCROLL TO EXPLORE</a>
+    <button class="motion-control mono" aria-pressed="false" type="button">Motion on <span aria-hidden="true">Ⅱ</span></button>
+  </div>
+</section>
+
+<div class="ribbon" aria-hidden="true"><div class="ribbon-track"><span>WE KEEP IN MOTION</span><b>✳</b><span>ENGINEERED FOR PROGRESS</span><b>✳</b><span>WE KEEP IN MOTION</span><b>✳</b><span>ENGINEERED FOR PROGRESS</span><b>✳</b></div></div>
+
+<!-- 02 ENGINEERING (pinned, scroll-driven exploded view) -->
+<section class="engineering" id="engineering" data-section="Engineering" aria-labelledby="eng-title">
+  <div class="eng-pin">
+    <div class="eng-head"><p class="mono">01 / THE THINKING BEHIND THE TURN</p></div>
+    <div class="eng-copy">
+      <h2 id="eng-title" class="h2">Every detail.<br><em>A purpose.</em></h2>
+      <div class="eng-steps">
+        <article class="eng-step is-active" data-step="0"><span class="step-n mono">01</span><h3>Precision in every detail.</h3><p>From the motor body to the mounting, every detail serves a purpose. Engineering that starts with your application.</p></article>
+        <article class="eng-step" data-step="1"><span class="step-n mono">02</span><h3>A range that works together.</h3><p>Single and three-phase motors, aluminium and cast iron bodies, and dedicated brake motor and coolant pump ranges.</p></article>
+        <article class="eng-step" data-step="2"><span class="step-n mono">03</span><h3>Progress that keeps moving.</h3><p>Since 2011, Pailot has brought practical engineering and personal attention to the industries that depend on motion.</p></article>
+      </div>
+    </div>
+    <div class="eng-progress" aria-hidden="true"><i></i><span class="mono">ASSEMBLY</span></div>
+  </div>
+</section>
+
+<!-- 03 RANGE (pinned horizontal scroll) -->
+<section class="range" id="range" data-section="Range" aria-labelledby="range-title">
+  <div class="range-pin">
+    <div class="range-head">
+      <div>
+        <p class="mono">02 / THE PAILOT COLLECTION</p>
+        <h2 id="range-title" class="h2">Find your power.<br><em>Make your next move.</em></h2>
+      </div>
+      <div class="range-tools">
+        <div class="filters" role="group" aria-label="Filter products">
+          <button class="chip is-active" data-filter="all" aria-pressed="true">All <sup>05</sup></button>
+          <button class="chip" data-filter="induction" aria-pressed="false">Induction</button>
+          <button class="chip" data-filter="speciality" aria-pressed="false">Speciality</button>
+        </div>
+        <p class="mono range-count"><b id="range-pos">01</b> / <span id="range-total">05</span></p>
+      </div>
+    </div>
+    <div class="range-viewport"><div class="range-track" id="range-track"></div></div>
+    <div class="range-foot"><div class="range-bar"><i id="range-bar"></i></div><p class="mono">SCROLL → &nbsp; <a href="assets/pailot-catalogue-2026.pdf" download>DOWNLOAD THE TECHNICAL CATALOGUE ↗</a></p></div>
+  </div>
+</section>
+
+<!-- 04 ABOUT -->
+<section class="about" id="about" data-section="Company" aria-labelledby="about-title">
+  <p class="mono sec-kicker">03 / ENGINEERED IN RAJKOT</p>
+  <h2 id="about-title" class="statement" data-words>We don’t just make motors. We move possibilities.</h2>
+  <p class="about-lead" data-words>Behind every revolution is a team that cares about what comes next. Pailot brings precision engineering and a practical understanding of your application together.</p>
+  <div class="about-grid">
+    <div class="about-photo" data-parallax-wrap>
+      <div class="photo-mask"><img src="assets/photos/about-us-copy-copy.webp" alt="Pailot Motors company photograph" loading="lazy" data-parallax="-12"></div>
+      <div class="photo-fallback" hidden><strong>PAILOT</strong><span>ENGINEERING WITH PURPOSE.</span></div>
+      <span class="mono photo-cap">A LEGACY IN THE MAKING — SINCE 2011</span>
+    </div>
+    <div class="stats">
+      <div class="stat"><b><span data-count="2011" data-plain>2011</span></b><span class="mono">OUR JOURNEY BEGAN</span></div>
+      <div class="stat"><b>1 &amp; 3</b><span class="mono">PHASE MOTOR SOLUTIONS</span></div>
+      <div class="stat"><b><span data-count="50">50</span><small>HP</small></b><span class="mono">UP TO — ACROSS THE RANGE</span></div>
+      <div class="stat"><b><span data-count="368">368</span><small>+</small></b><span class="mono">CLIENTS SERVED</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 INDUSTRIES -->
+<section class="industries" id="industries" data-section="Industries" aria-labelledby="ind-title">
+  <p class="mono sec-kicker">04 / A WORLD OF APPLICATIONS</p>
+  <h2 id="ind-title" class="h2">Where there’s work to do,<br><em>there’s Pailot.</em></h2>
+  <ul class="ind-list" id="ind-list">
+    <li><button data-img="Manufacturing.png" data-name="Manufacturing"><span class="mono">01</span><strong>Manufacturing</strong><i>↗</i></button></li>
+    <li><button data-img="Agriculture.png" data-name="Agriculture"><span class="mono">02</span><strong>Agriculture</strong><i>↗</i></button></li>
+    <li><button data-img="HVAC.png" data-name="HVAC"><span class="mono">03</span><strong>HVAC</strong><i>↗</i></button></li>
+    <li><button data-img="Water-treatment.png" data-name="Water treatment"><span class="mono">04</span><strong>Water treatment</strong><i>↗</i></button></li>
+  </ul>
+  <p class="ind-also">Also serving oil &amp; gas, food processing, renewable energy and heat treatment.</p>
+  <a class="btn magnetic" href="#contact"><span>Discuss your application</span><i>↗</i></a>
+  <figure class="ind-preview" id="ind-preview" aria-hidden="true"><img id="ind-img" alt="" src=""><figcaption class="mono" id="ind-cap"></figcaption></figure>
+</section>
+
+<!-- 06 CATALOGUE -->
+<section class="catalogue" id="catalogue" data-section="Catalogue" aria-labelledby="cat-title">
+  <p class="mono sec-kicker">05 / THE DETAILS MAKE THE DIFFERENCE</p>
+  <div class="cat-layout">
+    <div class="cat-stage" id="cat-stage">
+      <div class="cat-pages">
+        <a class="cat-page cp-3" href="assets/pailot-catalogue-2026.pdf#page=7" target="_blank" rel="noopener" aria-label="Performance data"><img src="assets/mini-catalogue.jpeg" alt="" loading="lazy"></a>
+        <a class="cat-page cp-2" href="assets/pailot-catalogue-2026.pdf#page=2" target="_blank" rel="noopener" aria-label="About Pailot"><img src="assets/catalogue-001.jpg" alt="" loading="lazy"></a>
+        <a class="cat-page cp-1" href="assets/pailot-catalogue-2026.pdf" target="_blank" rel="noopener" aria-label="Open the 2026 Pailot catalogue"><img src="assets/catalogue-000.jpg" alt="Pailot 2026 catalogue cover" loading="lazy"><span class="sheen"></span></a>
+      </div>
+      <div class="cat-floor"></div>
+    </div>
+    <div class="cat-copy">
+      <h2 id="cat-title" class="h2">All the power.<br><em>All the details.</em></h2>
+      <p>Ratings. Dimensions. Performance.<br>Everything you need to make the right move.</p>
+      <a class="btn magnetic" href="assets/pailot-catalogue-2026.pdf" download><span>Get the 2026 catalogue</span><i>↓</i></a>
+      <p class="mono file-meta">PDF / 8 PAGES / 3.9 MB</p>
+      <div class="resource-links">
+        <a href="assets/pailot-catalogue-2026.pdf#page=4" target="_blank" rel="noopener">Mounting dimensions <i>↗</i></a>
+        <a href="assets/pailot-catalogue-2026.pdf#page=7" target="_blank" rel="noopener">Performance data <i>↗</i></a>
+        <a href="assets/mini-catalogue.jpeg" target="_blank" rel="noopener">Product overview <i>↗</i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 CONTACT -->
+<section class="contact" id="contact" data-section="Contact" aria-labelledby="contact-title">
+  <p class="mono sec-kicker">06 / THE NEXT REVOLUTION STARTS HERE</p>
+  <div class="contact-layout">
+    <div class="contact-copy">
+      <h2 id="contact-title" class="h1">Let’s make <em>moves.</em></h2>
+      <p class="hero-intro">Tell us what you need to power.<br>We’ll help you find the right motor.</p>
+      <a class="contact-big magnetic" href="tel:+917887885173">+91 78878 85173 <i>↗</i></a>
+      <a class="contact-big small magnetic" href="mailto:info@pailotmotors.com">info@pailotmotors.com</a>
+      <address>Uttam Industrial Area, Plot No. 44,<br>Lothda, Rajkot – 360024, Gujarat, India.</address>
+    </div>
+    <form id="enquiry-form" class="glass">
+      <h3>Your next project, in motion.</h3>
+      <div class="form-row"><label>Your name<input name="name" autocomplete="name" placeholder="Full name" required></label><label>Company<input name="company" autocomplete="organization" placeholder="Company name"></label></div>
+      <div class="form-row"><label>Email<input name="email" type="email" autocomplete="email" placeholder="you@company.com" required></label><label>Phone<input name="phone" type="tel" autocomplete="tel" placeholder="+91"></label></div>
+      <label>Product<select name="product" id="enquiry-product"><option value="">Help me choose a motor</option><option>3-Phase C.I. Induction Motor</option><option>3-Phase Aluminium Induction Motor</option><option>1-Phase C.I. Induction Motor</option><option>Brake Motor</option><option>Coolant Pump</option></select></label>
+      <label>Your requirements<textarea name="message" rows="3" placeholder="Power, speed, mounting, application…" required></textarea></label>
+      <div class="form-send"><button type="submit" class="btn wa-btn magnetic"><svg class="wa-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>Send on WhatsApp</span></button><button type="submit" class="form-email" value="email">or send by email</button></div>
+      <p class="form-note mono">OPENS WHATSAPP WITH YOUR ENQUIRY READY — PRESS SEND THERE.</p>
+      <p id="form-status" role="status"></p>
+    </form>
+  </div>
+  <div class="footer-word" aria-hidden="true"><span>PAILOT</span></div>
+</section>
+</main>
+
+<footer class="site-footer"><span>© <span id="year">2026</span> Pailot Motors</span><span class="mono">WE KEEP IN MOTION.</span><a href="#home" data-cursor="Top">Back to top ↑</a></footer>
+
+<div class="wa" id="wa">
+  <div class="wa-panel" id="wa-panel" role="dialog" aria-label="Chat with Pailot Motors on WhatsApp" data-lenis-prevent hidden>
+    <header><svg class="wa-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><div><strong>Pailot Motors</strong><span>Chat on WhatsApp</span></div><button type="button" class="wa-close" aria-label="Close chat">×</button></header>
+    <p class="wa-bubble">Hello! Tell us what you need to power, and we’ll help you find the right motor.</p>
+    <div class="wa-presets" id="wa-presets" role="group" aria-label="Quick enquiries"></div>
+    <p class="wa-or"><span>or write your own</span></p>
+    <form id="wa-form">
+      <input name="name" placeholder="Your name" autocomplete="name" aria-label="Your name">
+      <textarea name="message" rows="2" placeholder="Type your message…" aria-label="Your message" required></textarea>
+      <button type="submit" class="wa-btn"><svg class="wa-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>Send</span></button>
+    </form>
+    <small>Opens WhatsApp. You can edit the message there before sending.</small>
+  </div>
+  <button type="button" class="wa-fab" id="wa-fab" aria-label="Chat with us on WhatsApp" aria-expanded="false" aria-controls="wa-panel"><svg class="wa-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></button>
+</div>
+
+<dialog id="product-dialog" data-lenis-prevent aria-labelledby="dialog-title">
+  <button class="dialog-close" aria-label="Close specifications">×</button>
+  <span class="mono">THE PAILOT COLLECTION</span>
+  <h2 id="dialog-title"></h2>
+  <p id="dialog-description"></p>
+  <div id="dialog-photos"></div>
+  <dl id="dialog-specs"></dl>
+  <div class="dialog-actions"><button class="btn btn-fill" id="enquire-product"><span>Enquire about this motor</span><i>↗</i></button><a class="dialog-catalogue mono" href="assets/pailot-catalogue-2026.pdf" target="_blank" rel="noopener">TECHNICAL CATALOGUE ↗</a></div>
+</dialog>
+</body>
+</html>

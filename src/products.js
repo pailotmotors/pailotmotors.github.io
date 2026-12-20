@@ -1,0 +1,10 @@
+export const PRODUCTS = [
+  {id: 'ci', name: '3-Phase induction', label: '3-Phase C.I. Induction Motor', body: 'Cast iron body', category: 'induction', power: '0.25–50 HP', frame: '63–225', speed: '3000 / 1500 / 1000 RPM', mount: 'Foot / Flange', description: 'Cast iron induction motors with multiple power ratings, speeds and mounting options for industrial applications.', images: ['assets/products/ci.webp', 'assets/products/ci-flange.webp']},
+  {id: 'alu', name: '3-Phase induction', label: '3-Phase Aluminium Induction Motor', body: 'Aluminium body', category: 'induction', power: '0.25–3 HP', frame: '63–100', speed: '3000 / 1500 / 1000 RPM', mount: 'Foot / Flange / Face', description: 'An aluminium body induction motor range with foot, flange and face mounting options.', images: ['assets/products/alu.webp']},
+  {id: 'single', name: '1-Phase induction', label: '1-Phase C.I. Induction Motor', body: 'Cast iron body', category: 'induction', power: '0.25–3 HP', frame: '71–112', speed: '1500 RPM', mount: 'Foot / Flange', description: 'Single-phase induction motors in a cast iron body. Ask our team about the right rating and mounting for your application.', images: ['assets/products/single.webp']},
+  {id: 'brake', name: 'Brake motor', label: 'Brake Motor', body: 'Cast iron body', category: 'speciality', power: '0.25–3 HP', frame: '71–112', speed: '1500 RPM', mount: 'Foot / Flange', description: 'A dedicated brake motor range with foot and flange mounting. Share your operating requirements for selection support.', images: ['assets/products/brake.webp']},
+  {id: 'pump', name: 'Coolant pump', label: 'Coolant Pump', body: 'For coolant circulation', category: 'speciality', power: '0.15–0.25 HP', frame: '63 / 71', speed: '3000 RPM', mount: 'Confirm with our team', description: 'Coolant pumps in 0.15–0.25 HP ratings. Contact us for dimensions and application suitability.', images: ['assets/products/pump.webp']}
+];
+export function productPhoto(p, src = p.images[0]) {
+  return `<img src="${src}" alt="Pailot ${p.label}" loading="lazy" draggable="false">`;
+}

@@ -1,0 +1,7 @@
+node_modules/
+netlify-dist/
+legacy/
+*.zip
+.wrangler/
+.openai/
+.env*

@@ -1,0 +1,32 @@
+NETLIFY DEPLOYMENT
+
+The prepared netlify-dist folder is ready to publish. It contains index.html
+at the root, the original product photos and the automatically rotating teal
+112F model. No visitor uploads or server runtime are needed.
+
+Manual deployment:
+1. Sign in at https://app.netlify.com/drop
+2. Drag the netlify-dist folder onto the page.
+   Alternatively, extract UPLOAD-THIS-pailot-netlify.zip and drag its folder.
+   Upload only this hosting bundle, not a ZIP of the whole source project.
+3. Netlify provides the live URL after deployment.
+
+CLI deployment (run from this project directory with internet access):
+  npx netlify-cli login
+  npx netlify-cli deploy --dir=netlify-dist --no-build --prod
+Follow the prompts to create or select your Netlify site.
+
+Rebuild the hosting bundle after editing dist:
+  python3 scripts/prepare-netlify.py
+
+For a connected Git repository, netlify.toml supplies the build command and
+publish directory. Set this folder as the base directory if the repository
+contains multiple projects.
+
+The model is split into files below 10 MB and reassembled by the browser.
+Its geometry, colours and auto-rotation are preserved. Model download also
+reassembles the original GLB. Keep every file in the hosting bundle together.
+Use preview.py with dist for the separate offline/local preview workflow.
+
+This package has been prepared locally; it has not yet been deployed to a
+Netlify account. No production domain or DNS settings have been changed.

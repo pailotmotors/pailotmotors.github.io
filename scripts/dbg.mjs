@@ -1,0 +1,11 @@
+import puppeteer from 'puppeteer-core';
+const b = await puppeteer.launch({executablePath:'/usr/bin/google-chrome',headless:'new',args:['--no-sandbox','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});
+const p = await b.newPage(); await p.setViewport({width:1440,height:900});
+await p.emulateMediaFeatures([{name:'prefers-reduced-motion',value:'reduce'}]);
+await p.goto('http://127.0.0.1:8731/');
+await p.waitForFunction(()=>!document.body.classList.contains('is-loading'),{timeout:150000});
+await new Promise(r=>setTimeout(r,4000));
+console.log(await p.evaluate(()=>{window.scrollTo(0,3000);return {sh:document.documentElement.scrollHeight,y:scrollY,bo:getComputedStyle(document.body).overflow,ho:getComputedStyle(document.documentElement).overflow,bh:document.body.scrollHeight}}));
+await new Promise(r=>setTimeout(r,1500));
+console.log(await p.evaluate(()=>({y:scrollY,secs:[...document.querySelectorAll('section')].map(s=>[s.id,Math.round(s.getBoundingClientRect().top+scrollY),Math.round(s.offsetHeight)])})));
+await b.close();

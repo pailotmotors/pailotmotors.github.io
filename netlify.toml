@@ -1,0 +1,3 @@
+[build]
+  command = "python3 scripts/prepare-netlify.py"
+  publish = "netlify-dist"

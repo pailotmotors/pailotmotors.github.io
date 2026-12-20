@@ -1,0 +1,10 @@
+{
+  "source_bytes": 94265516,
+  "web_bytes": 39930920,
+  "triangles_before": 1398129,
+  "triangles_after": 1398129,
+  "source_primitives": 7948,
+  "web_primitives": 21,
+  "meshes": 16,
+  "geometry": "Exact positions, normals, materials and ordered triangles within each material group retained. Exact duplicate vertices merged; face primitives batched by material."
+}
